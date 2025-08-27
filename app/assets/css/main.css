@@ -1,1 +1,9 @@
 @import 'tailwindcss';
+
+html {
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  @apply bg-linear-to-r from-blue-50 from-10% via-indigo-100 via-40% to-violet-100 to-90%;
+}
