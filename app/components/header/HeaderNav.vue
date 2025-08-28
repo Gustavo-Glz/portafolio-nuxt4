@@ -14,20 +14,20 @@ const navItems = [
     <div class="max-w-7xl mx-auto py-6 md:flex justify-between">
       <RouterLink
         to="#home"
-        class="text-2xl font-extrabold bg-linear-to-r from-blue-700 to-violet-600 bg-clip-text text-transparent cursor-pointer ease-in-out transition duration-300 hover:scale-105"
+        class="text-2xl font-bold bg-linear-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent cursor-pointer ease-in-out transition duration-300 hover:scale-105"
       >
-        {{ '<Gustavo />' }}
+        {{ '<Dev />' }}
       </RouterLink>
-      <nav class="md:flex items-center gap-10 text-gray-600">
+      <nav class="md:flex items-center gap-10">
         <RouterLink
           v-for="item in navItems"
           :key="item.name"
           :to="item.href"
-          class="hover:text-blue-700 transition-colors relative group"
+          class="text-gray-500 hover:text-blue-600 transition-colors relative group"
         >
           {{ item.name }}
           <span
-            class="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-blue-700 to-violet-600 transition-all duration-300 group-hover:w-full"
+            class="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-blue-600 to-violet-500 transition-all duration-300 group-hover:w-full"
           >
           </span>
         </RouterLink>

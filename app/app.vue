@@ -20,5 +20,5 @@ useHead({
 
 <template>
   <HeaderNav />
-  <h1>Hola Mundo</h1>
+  <HeroApp />
 </template>

@@ -5,5 +5,9 @@ html {
 }
 
 body {
-  @apply bg-linear-to-r from-blue-50 from-10% via-indigo-100 via-40% to-violet-100 to-90%;
+  @apply bg-linear-to-r from-blue-100 from-10% via-gray-200 via-40% to-violet-100 to-90%;
+}
+
+@theme {
+  --shadow-glow: 0 0 40px hsl(220 100% 50% / 0.3);
 }

@@ -16,4 +16,9 @@ export default defineNuxtConfig({
       pathPrefix: false,
     },
   ],
+  fonts: {
+    defaults: {
+      weights: [400, 500, 600, 700, 800],
+    },
+  },
 })
