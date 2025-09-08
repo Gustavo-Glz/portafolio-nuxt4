@@ -20,5 +20,8 @@ useHead({
 
 <template>
   <HeaderNav />
-  <HeroApp />
+  <main>
+    <HeroApp />
+    <AboutSection />
+  </main>
 </template>

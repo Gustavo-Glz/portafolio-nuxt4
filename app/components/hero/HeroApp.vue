@@ -1,7 +1,7 @@
 <script setup lang="ts"></script>
 
 <template>
-  <section class="mt-44 flex flex-col items-center gap-8">
+  <section class="py-32 flex flex-col items-center gap-8">
     <div
       class="bg-gradient-to-r from-blue-600 to-indigo-600 rounded-full size-40 flex items-center justify-center text-white text-5xl font-bold"
     >
@@ -35,6 +35,7 @@
           href="https://github.com/Gustavo-Glz"
           target="_blank"
           rel="noopener noreferrer"
+          aria-label="Ver mi perfil en GitHub"
           class="text-gray-700 hover:text-white hover:bg-blue-600 rounded-full transition-all duration-500 size-12 flex items-center justify-center"
         >
           <Icon name="bxl:github" size="2em" />
@@ -43,19 +44,21 @@
           href="https://www.linkedin.com/in/gustavo-gonz%C3%A1lez-montalvo-7aa92a228/"
           target="_blank"
           rel="noopener noreferrer"
+          aria-label="Ver mi perfil en LinkedIn"
           class="text-gray-700 hover:text-white hover:bg-blue-600 rounded-full transition-all duration-500 size-12 flex items-center justify-center"
         >
           <icon name="mdi:linkedin" size="2em" />
         </a>
         <a
-          href="mailto:gustavo.gonzalez.montalvo.com"
+          href="mailto:gustavo.gonzalez.montalvo@gmail.com"
+          aria-label="Enviame un correo"
           class="text-gray-700 hover:text-white hover:bg-blue-600 rounded-full transition-all duration-500 size-12 flex items-center justify-center"
         >
           <Icon name="material-symbols:mail-outline" size="2em" />
         </a>
       </div>
       <div class="text-gray-500 mt-4 animate-bounce">
-        <Icon name="mdi:arrow-bottom-circle-outline" size="2em" />
+        <Icon name="mdi:arrow-bottom" size="2em" />
       </div>
     </div>
   </section>
